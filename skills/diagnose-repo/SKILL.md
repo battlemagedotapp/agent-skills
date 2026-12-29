@@ -26,7 +26,8 @@ Perform an aggressive, strictly read-only, deterministic diagnosis of an entire 
    - **10x–100x performance opportunities** (algorithmic, I/O, caching, concurrency, cold-start, build/test-layer bottlenecks)
    - **2x–10x structural code reduction** (sedimentary layers where later surfaces like CLI, API, MCP, or native were bolted onto an older core; custom wrappers replaceable by official library defaults; duplicated domain logic)
    - **Missing deterministic contracts** (surfaces drifting out of sync instead of deriving mechanically from one core source of truth)
-   - **Dead weight** (obsolete eras, pre-1.0 backwards-compatibility shims, wrong-layer slow tests, docs that only restate code)
+   - **Dead weight** (obsolete eras, pre-1.0 backwards-compatibility shims, docs that only restate code)
+   - **Verification & test-pyramid waste** (empirically slow build/test steps, pure logic trapped in slow E2E/browser/container/VM suites, cold container restarts, duplicate or brittle hardcoded-timeout tests, and test-only production shortcuts)
 4. **Question overcomplicated or agent-invented features:** Flag any feature or abstraction that looks disproportionately complex or appears to have been over-engineered by past agent cycles and is holding the architecture back—explain what untangles if it is simplified or dropped.
 
 ## Output Format (Concise, Evidence-Backed, Scannable)

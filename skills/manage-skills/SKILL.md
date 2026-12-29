@@ -9,7 +9,13 @@ description: >-
 
 # Manage Global Agent Skills
 
-Personal global skills live in the private GitHub repository `battlemagedotapp/agent-skills` (SSH: `git@github.com:battlemagedotapp/agent-skills.git`), checked out locally at `/home/aman/.t3/projects/agent-skills`.
+Personal **shared** global skills live in the private GitHub repository `battlemagedotapp/agent-skills` (SSH: `git@github.com:battlemagedotapp/agent-skills.git`), checked out locally at `/home/aman/.t3/projects/agent-skills`.
+
+## Scope: Shared vs. Machine-Specific
+
+- **Shared skills** (useful on every machine, e.g., laptop + `dell-server`): put in `battlemagedotapp/agent-skills` and sync via `npx skills`.
+- **Machine-specific or tool-managed skills** (tied to one host's local apps, hardware, or toolchain—such as `hex*` on the laptop or locally symlinked `blood`): keep **local-only** on that machine. Do **not** add or move them into `battlemagedotapp/agent-skills` or sync them to other machines.
+- If it's unclear whether a new skill should be shared or local-only, ask briefly before adding it to the repo.
 
 ## Workflow
 

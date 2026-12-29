@@ -2,14 +2,14 @@
 name: manage-skills
 description: >-
   Use whenever the user asks to create, edit, delete, or sync a personal global
-  agent skill. Keeps all personal global skills backed up in the private
+  agent skill. Keeps all personal global skills backed up in the
   battlemagedotapp/agent-skills GitHub repo, installs them locally via npx skills,
   and reminds the user to sync other machines (such as dell-server).
 ---
 
 # Manage Global Agent Skills
 
-Personal **shared** global skills live in the private GitHub repository `battlemagedotapp/agent-skills` (SSH: `git@github.com:battlemagedotapp/agent-skills.git`), checked out locally at `/home/aman/.t3/projects/agent-skills`.
+Personal **shared** global skills live in the GitHub repository `battlemagedotapp/agent-skills` (SSH: `git@github.com:battlemagedotapp/agent-skills.git`), checked out locally at `~/.t3/projects/agent-skills`.
 
 ## Scope: Shared vs. Machine-Specific
 
@@ -20,7 +20,7 @@ Personal **shared** global skills live in the private GitHub repository `battlem
 ## Workflow
 
 1. **Locate or clone the repo:**
-   - Work inside `/home/aman/.t3/projects/agent-skills` (if missing on this machine, clone `git@github.com:battlemagedotapp/agent-skills.git` there, and `git pull --ff-only` first if already present).
+   - Work inside `~/.t3/projects/agent-skills` (if missing on this machine, clone `git@github.com:battlemagedotapp/agent-skills.git` there, and `git pull --ff-only` first if already present).
    - Never make standalone edits directly inside `~/.agents/skills/` for personal skills—always edit in `skills/<name>/SKILL.md` inside this repo so changes stay backed up in Git.
 
 2. **Create, update, or remove the skill:**

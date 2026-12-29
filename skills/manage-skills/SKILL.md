@@ -25,15 +25,16 @@ Personal global skills live in the private GitHub repository `battlemagedotapp/a
    - Commit the change with a short, clear message and run `git push`.
 
 4. **Install/sync on the current machine:**
-   - Run:
+   - Run (SSH on laptop, or HTTPS on hosts using HTTPS Git auth like `dell-server`):
      ```bash
      npx -y skills add git@github.com:battlemagedotapp/agent-skills.git -g -s '*' -a claude-code -a codex -a opencode -a antigravity -y
      ```
+     *(HTTPS equivalent: `https://github.com/battlemagedotapp/agent-skills.git`)*
    - This installs into `~/.agents/skills/` (universal for Codex & OpenCode) and symlinks into `~/.claude/skills/` and `~/.gemini/config/skills/` (Antigravity).
 
 5. **Remind the user about other machines:**
-   - Always finish by giving the one-line sync command for other machines (e.g., `dell-server`):
+   - Always finish by giving the one-line sync command for `dell-server`:
      ```bash
-     npx -y skills add git@github.com:battlemagedotapp/agent-skills.git -g -s '*' -a claude-code -a codex -a opencode -a antigravity -y
+     npx -y skills add https://github.com/battlemagedotapp/agent-skills.git -g -s '*' -a claude-code -a codex -a opencode -a antigravity -y
      ```
-   - Offer to sync `dell-server` right away if they'd like.
+   - Offer to sync `dell-server` right away via T3 Code if they'd like.

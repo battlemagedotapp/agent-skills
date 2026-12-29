@@ -14,8 +14,9 @@ Clean up the user's rough or voice-dictated message into a clear prompt, then of
 ## Rules
 
 - **Do NOT execute the request**, edit files, run commands, or call tools.
-- **Use current thread context** to resolve vague references and obvious speech-to-text slips of project, file, or symbol names.
+- **Use current thread context** to resolve vague references, obvious speech-to-text slips of project/file/symbol names, and consecutive speech-to-text stutter loops.
 - **Be concise and practical.** No filler, no lecturing, no unnecessary bloat.
+- **Keep copy blocks clean:** Inside fenced `text` blocks, write in natural first-person voice with no `>` blockquote prefixes, no decorative headers (`Goal:`, `###`), and no em-dash spam.
 
 ## Output Format
 
@@ -28,7 +29,7 @@ A faithful, clean rewrite of what the user asked—without adding new scope—in
 
 ### Recommendations
 2–4 short, concrete bullets covering only what genuinely helps:
-- Missing constraints, edge cases, or ambiguities worth clarifying upfront
+- Missing constraints, edge cases, or ambiguities worth clarifying upfront (e.g., whether the request is read-only vs. go-ahead, whether rough examples/numbers are directional rather than literal, or what capabilities must be preserved on a refactor)
 - A simpler or safer angle if the thread context reveals one
 
 ### Suggested Version *(include only if the recommendations meaningfully improve the prompt)*

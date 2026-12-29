@@ -25,7 +25,7 @@ Personal **shared** global skills live in the private GitHub repository `battlem
 
 2. **Create, update, or remove the skill:**
    - Place each skill at `skills/<skill-name>/SKILL.md` with valid YAML frontmatter (`name` and `description`; add `disable-model-invocation: true` if the user only wants manual `/` invocation).
-   - Keep `SKILL.md` concise and clear.
+   - Keep `SKILL.md` concise, clear, and self-contained (do not cross-reference other skills), and verify a new skill's trigger does not overlap an existing skill.
 
 3. **Commit and push to GitHub:**
    - Commit the change with a short, clear message and run `git push`.

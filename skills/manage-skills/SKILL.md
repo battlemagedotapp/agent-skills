@@ -27,13 +27,13 @@ Personal global skills live in the private GitHub repository `battlemagedotapp/a
 4. **Install/sync on the current machine:**
    - Run:
      ```bash
-     npx -y skills add git@github.com:battlemagedotapp/agent-skills.git -g -s '*' -y
+     npx -y skills add git@github.com:battlemagedotapp/agent-skills.git -g -s '*' -a claude-code -a codex -a opencode -a antigravity -y
      ```
-   - Ensure Antigravity (`~/.gemini/config/skills/`) also has symlinks to `~/.agents/skills/<name>` if `npx skills` didn't link that directory.
+   - This installs into `~/.agents/skills/` (universal for Codex & OpenCode) and symlinks into `~/.claude/skills/` and `~/.gemini/config/skills/` (Antigravity).
 
 5. **Remind the user about other machines:**
    - Always finish by giving the one-line sync command for other machines (e.g., `dell-server`):
      ```bash
-     npx -y skills add git@github.com:battlemagedotapp/agent-skills.git -g -s '*' -y
+     npx -y skills add git@github.com:battlemagedotapp/agent-skills.git -g -s '*' -a claude-code -a codex -a opencode -a antigravity -y
      ```
    - Offer to sync `dell-server` right away if they'd like.

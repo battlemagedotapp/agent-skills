@@ -5,7 +5,7 @@ Personal global agent skills backed up on GitHub and installed via `npx skills`.
 ## Install / Sync on any machine
 
 ```bash
-npx -y skills add git@github.com:battlemagedotapp/agent-skills.git -g -s '*' -y
+npx -y skills add git@github.com:battlemagedotapp/agent-skills.git -g -s '*' -a claude-code -a codex -a opencode -a antigravity -y
 ```
 
 To update already-installed skills and discover newly added ones:
